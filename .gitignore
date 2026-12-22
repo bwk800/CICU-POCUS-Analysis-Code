@@ -1,0 +1,6 @@
+# Local files not to be posted
+center_merge.json
+*.xlsx
+!example_output/*.xlsx
+output/
+__pycache__/
