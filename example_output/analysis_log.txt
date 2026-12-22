@@ -1,0 +1,45 @@
+Records in data file: 119; excluded IDs [1, 11, 14]; analyzed n = 116
+CICU beds: median 22 (IQR 14-30), n = 113
+Countries: ['Argentina', 'Belgium', 'Brazil', 'Canada', 'Chile', 'Mexico', 'Pakistan', 'Peru', 'USA']
+U.S. states (incl. DC): 30 ['AR', 'CA', 'CO', 'CT', 'DC', 'DE', 'FL', 'GA', 'IA', 'IL', 'IN', 'KY', 'MA', 'MD', 'ME', 'MI', 'MN', 'MO', 'NC', 'NY', 'OH', 'OK', 'OR', 'PA', 'SC', 'TN', 'TX', 'UT', 'VA', 'WI']
+Centers: 66; respondents per center median 1 (range 1-9); centers with >1 respondent: 21 (64 respondents); respondents without a center: 7
+S2 "none of these" (%): {'APPs should perform (Q12)': 3, 'Surgeons should perform (Q13)': 12, 'Anesthesiologists should perform (Q14)': 4, 'Intensivists should perform (Q15)': 1, 'Non-ICU cardiologists should perform (Q16)': 12, 'Rotating residents should perform (Q17)': 13}
+Significant subgroup differences (q < 0.05):
+  APP vs. physician | Own POCUS use (Q11) | Central vascular access: 83% vs 100% (q = 0.042)
+  APP vs. physician | Own POCUS use (Q11) | Limited cardiac assessment: 39% vs 77% (q = 0.042)
+  APP vs. physician | Rotating residents should perform (Q17) | Thoracentesis: 14% vs 51% (q = 0.042)
+  APP vs. physician | Rated “feasible and relevant” only (Q24; sensitivity analysis) | Central vascular access: 65% vs 89% (q = 0.046)
+  APP vs. physician | Rated “feasible and relevant” only (Q24; sensitivity analysis) | Paracentesis: 57% vs 85% (q = 0.046)
+  APP vs. physician | Rated “feasible and relevant” only (Q24; sensitivity analysis) | Lung US: 48% vs 76% (q = 0.046)
+  APP vs. physician | Rated “feasible and relevant” only (Q24; sensitivity analysis) | Abdominal US: 36% vs 67% (q = 0.046)
+  >10 vs. ≤10 years | Own POCUS use (Q11) | Limited cardiac assessment: 45% vs 80% (q = 0.025)
+  >10 vs. ≤10 years | Own POCUS use (Q11) | Airway/pulmonary/abdominal/other: 24% vs 61% (q = 0.025)
+Within-center check: 11 centers with both APP and physician respondents (19 APPs, 23 physicians)
+  Central vascular access: APP 84% vs physician 100%
+  Peripheral venous access: APP 58% vs physician 74%
+  Peripheral arterial access: APP 95% vs physician 100%
+  Thoracentesis: APP 58% vs physician 74%
+  Paracentesis: APP 32% vs physician 61%
+  Limited cardiac assessment: APP 42% vs physician 96%
+  Cardiac arrest evaluation: APP 37% vs physician 61%
+  Airway/pulmonary/abdominal/other: APP 32% vs physician 65%
+Clustered logistic regression: 73 clusters
+  Central vascular access: OR 0.38 (0.05-2.99), q = 0.360
+  Peripheral venous access: OR 0.51 (0.22-1.18), q = 0.229
+  Peripheral arterial access: OR 0.52 (0.14-1.88), q = 0.360
+  Thoracentesis: OR 0.59 (0.22-1.57), q = 0.360
+  Paracentesis: OR 0.56 (0.25-1.27), q = 0.263
+  Limited cardiac assessment: OR 0.21 (0.08-0.58), q = 0.009
+  Cardiac arrest evaluation: OR 0.42 (0.17-1.05), q = 0.170
+  Airway/pulmonary/abdominal/other: OR 0.20 (0.08-0.51), q = 0.006
+Program components (center level, 4 categories): Dedicated CICU US machines: adequate 73%, present 90%, absent-needed 8%; Process for permanent storage of POCUS images: adequate 11%, present 38%, absent-needed 60%; Process for reporting POCUS findings: adequate 6%, present 37%, absent-needed 61%; Process for image review: adequate 2%, present 32%, absent-needed 65%; Process for echo lab to access/review images: adequate 7%, present 25%, absent-needed 67%; Educational partnership with echo lab: adequate 4%, present 26%, absent-needed 68%; QI process for POCUS: adequate 1%, present 15%, absent-needed 81%; Process for billing for POCUS guided procedures: adequate 9%, present 17%, absent-needed 80%; Process for billing for diagnostic POCUS: adequate 2%, present 13%, absent-needed 83%
+Image review process present: respondents agreed at 50% of 20 multi-respondent centers
+Beds per US machine: median 10 across 65 centers (center medians)
+Chest tubes most often placed by Intensivist: 56% of 61 centers
+Chest tubes most often placed by Cardiac Surgery: 41% of 61 centers
+US for chest tube rated very/somewhat likely, Anesthesia: 63% of 39 centers (63% of 51 respondents)
+US for chest tube rated very/somewhat likely, Cardiac surgery: 28% of 59 centers (34% of 96 respondents)
+US for chest tube rated very/somewhat likely, General surgery: 40% of 43 centers (38% of 52 respondents)
+US for chest tube rated very/somewhat likely, Interventional cardiology: 79% of 49 centers (80% of 71 respondents)
+US for chest tube rated very/somewhat likely, Intensivist: 89% of 66 centers (89% of 114 respondents)
+US for chest tube rated very/somewhat likely, Interventional radiology: 92% of 59 centers (93% of 85 respondents)
